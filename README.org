@@ -1,10 +1,14 @@
-#+title: netlify-src-blob
 #+author: conao3
 
-[[https://github.com/conao3/netlify-src-blob][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/netlify-src-blob.png]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="netlify-src-blob: Blob files for the conao3.com website, hosted on Netlify" width="880"></p>
 
-[[https://github.com/conao3/netlify-src-blob/blob/master/LICENSE][https://img.shields.io/github/license/conao3/netlify-src-blob.svg?style=flat-square]]
-[[https://github.com/conao3/netlify-src-blob/releases][https://img.shields.io/github/tag/conao3/netlify-src-blob.svg?style=flat-square]]
+#+html: <p align="center"><strong>Blob files for the conao3.com website, hosted on Netlify</strong></p>
+
+#+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/netlify-src-blob" alt="License"></a> <a href="https://github.com/conao3/netlify-src-blob/stargazers"><img src="https://img.shields.io/github/stars/conao3/netlify-src-blob?style=flat" alt="GitHub stars"></a></p>
+
+#+html: <p align="center"><a href="#getting-started">Getting Started</a> | <a href="#contributing">Contributing</a> | <a href="#license">License</a></p>
+
+#+html: <h1>netlify-src-blob</h1>
 
 * Overview
 
