@@ -1,37 +1,39 @@
 #+author: conao3
 
 #+html: <p align="center"><img src="docs/assets/banner.png" alt="netlify-src-blob: Blob files for the conao3.com website, hosted on Netlify" width="880"></p>
-
 #+html: <p align="center"><strong>Blob files for the conao3.com website, hosted on Netlify</strong></p>
-
 #+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/netlify-src-blob" alt="License"></a> <a href="https://github.com/conao3/netlify-src-blob/stargazers"><img src="https://img.shields.io/github/stars/conao3/netlify-src-blob?style=flat" alt="GitHub stars"></a></p>
-
-#+html: <p align="center"><a href="#getting-started">Getting Started</a> | <a href="#contributing">Contributing</a> | <a href="#license">License</a></p>
-
+#+html: <p align="center"><a href="#quick-start">Quick Start</a> | <a href="#contents">Contents</a> | <a href="#license">License</a></p>
 #+html: <h1>netlify-src-blob</h1>
 
-* Overview
+Separating static stylesheets and binary media from article repositories keeps blog source trees compact and quick to clone. =netlify-src-blob= holds the CSS and image assets hosted on Netlify for =conao3.com=.
 
-This repository contains blob files for [[https://conao3.com][conao3.com]], hosted on Netlify.
+* Quick Start
 
-* Getting Started
+Clone the repository to inspect or update the hosted assets:
 
-Clone the repository:
-
-#+begin_src shell
+#+begin_src sh
 git clone https://github.com/conao3/netlify-src-blob.git
+cd netlify-src-blob
+ls -la css files images
 #+end_src
 
-* Contributing
+Reference the deployed stylesheets from site templates:
 
-Contributions are welcome. Feel free to open an issue or submit a pull request on [[https://github.com/conao3/netlify-src-blob][GitHub]].
+#+begin_src html
+<link rel="stylesheet" href="/css/custom.css">
+<link rel="stylesheet" href="/css/syntax.css">
+#+end_src
+
+* Contents
+
+| Path | Description |
+|------+-------------|
+| =css/custom.css= | Custom site styling overrides |
+| =css/syntax.css= | Code block syntax highlighting styles |
+| =files/= | Static downloadable and embedded files |
+| =images/logo.jpg= | Site logo image |
 
 * License
 
-This project is licensed under the Creative Commons Attribution 4.0 International Public License (CC BY).
-
-See the [[https://github.com/conao3/netlify-src-blob/blob/master/LICENSE][LICENSE]] file for details.
-
-* Author
-
-Naoya Yamashita ([[https://github.com/conao3][conao3]])
+CC BY 4.0. See [[file:LICENSE][LICENSE]] for details.
